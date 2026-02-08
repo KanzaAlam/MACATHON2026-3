@@ -7,6 +7,9 @@ import SwipeInterface from './components/SwipeInterface';
 import ShoppingAssistant from './components/ShoppingAssistant';
 import ProfileSetup from './components/ProfileSetup';
 
+import './index.css';
+
+
 const App: React.FC = () => {
   const [view, setView] = useState<'onboarding' | 'dashboard' | 'wardrobe' | 'swipe' | 'chat'>('onboarding');
   const [wardrobe, setWardrobe] = useState<ClothingItem[]>([]);
